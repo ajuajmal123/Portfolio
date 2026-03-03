@@ -43,7 +43,7 @@ export const projects: Project[] = [
     ],
     techStack: ["Next.js", "React", "Tailwind CSS", "Zustand", "Node.js", "Express.js", "MongoDB", "Cloudinary", "AWS EC2", "Vercel"],
     githubUrl: "",
-    liveUrl: "#", // Live link implied in resume but no URL provided
+    liveUrl: "https://www.shopalbayadh.com/", // Live link implied in resume but no URL provided
   },
   {
     slug: "cockroach-creatives",
